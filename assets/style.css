@@ -137,3 +137,11 @@ html[lang^="zh"] .eyebrow,html[lang^="zh"] .part .num{letter-spacing:.08em}
 .album img{width:100%;height:100%;object-fit:cover;transition:transform .2s}
 .album a:hover img{transform:scale(1.04)}
 @media(max-width:560px){.album{grid-template-columns:repeat(3,1fr);gap:6px}}
+
+.langs{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:26px}
+.lang{display:flex;flex-direction:column;gap:4px;padding:16px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);text-decoration:none;color:inherit}
+.lang b{font-size:20px;color:var(--gold,#c9a45c)}
+.lang span{font-size:14px;color:var(--muted)}
+.lang:hover{border-color:var(--gold,#c9a45c)}
+.soon{display:inline-block;margin-top:10px;padding:10px 16px;border:1px dashed var(--line);border-radius:8px;color:var(--muted)}
+[dir=rtl] .part summary .chev{transform:scaleX(-1)}
