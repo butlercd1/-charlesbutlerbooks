@@ -3,11 +3,11 @@
 **Project:** Charles Butler Books — https://www.charlesbutlerbooks.com/  
 **Project owner:** Charles Butler  
 **Last updated:** 2026-12-21  
-**Status:** Collaboration workflow and Amazon link improvements proposed for review; translation files pending.
+**Status:** Collaboration workflow and Amazon link improvements merged (PR #1); free Bible resource section added for review; translation files pending.
 
 ## Existing site
 
-- `index.html`: English author homepage and book catalog.
+- `index.html`: English author homepage and book catalog, including a Free Bible & Christian Resources section linking to the BSB reader and publisher's free downloads.
 - `shop/index.html`: bookshop; keep the catalog links consistent with the homepage.
 - `zh/index.html`: Simplified Chinese edition and free PDF/EPUB downloads. Preserve this existing page.
 - `assets/style.css` and `assets/`: shared visual design and media.
@@ -50,3 +50,4 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 ## Handoff log
 
 - 2026-12-21 — ChatGPT inspected the existing repository structure and identified the current Amazon search links. Proposed this shared collaboration workflow and a direct Half Inch product link. No translation asset was published.
+- 2026-12-21 — ChatGPT added a Free Bible navigation link and resource section on a separate branch at Charles's request. External BSB reader, download page, and public-domain licensing page were verified. No book editions or translation assets were changed.
