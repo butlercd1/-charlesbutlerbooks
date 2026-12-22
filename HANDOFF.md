@@ -56,3 +56,4 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-22 — Claude added the Japanese edition (`/ja/`, PDF + EPUB in `downloads/`, cover, homepage card and language-bar button), at Charles's request. EPUB passes epubcheck with 0 errors; PDF has linked contents and case file.
 - 2026-12-22 — Claude removed three Venice photos (family-19, -20, -21) from the family album at Charles's request.
 - 2026-12-22 — Claude added 42 photos from Charles's shared Google Photos album (assets/album/photo-NN.jpg; one near-duplicate glacier shot left out) and ordered the whole album by age, as he asked.
+- 2026-12-22 — Claude removed 5 album photos at Charles's request (photo-38.jpg photo-11.jpg family-11.jpg photo-33.jpg photo-13.jpg).
