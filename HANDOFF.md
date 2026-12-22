@@ -66,3 +66,4 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-22 — Claude removed the Shady Grove church photo again (it came from the internet, no permission yet); the country church etching is back on the Ch 40 card.
 - 2026-12-22 — Shroud story card now uses the public-domain photo "Full length negatives of the shroud of Turin" from Wikimedia Commons (front view cropped and tinted sepia; https://commons.wikimedia.org/wiki/File:Full_length_negatives_of_the_shroud_of_Turin.jpg, marked Public domain) in place of the engraving, at Charles's request.
 - 2026-12-22 — Replaced all 18 translated PDF/EPUB downloads with corrected editions (chapter 24 church name now Shady Grove Baptist Church; Thai PDF quotation marks fixed).
+- 2026-12-22 — Shady Grove Baptist Church photo back on the Ch 40 story card; Charles approved its use.
