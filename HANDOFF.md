@@ -69,3 +69,4 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-22 — Shady Grove Baptist Church photo back on the Ch 40 story card; Charles approved its use.
 - 2026-12-22 — Added Indonesian (/id/), Malay (/ms/) and Urdu (/ur/, right-to-left, Nastaliq/Naskh system fonts) pages with free PDF/EPUB downloads and covers; language bar and homepage languages section list all 12 editions.
 - 2026-12-22 — At Charles's request, removed five family album photos (Rome fountain, beach selfie, Christmas tree group, tree-lined road group, Winslow group); copies kept privately in project files.
+- 2026-12-22 — At Charles's request, removed the children's names (and the granddaughters mention) from the About section on every page; generator applies per-language about_replace from langs_ui.json so rebuilds keep them off. The book and downloads are unchanged.
