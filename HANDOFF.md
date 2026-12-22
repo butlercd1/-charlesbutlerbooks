@@ -59,3 +59,4 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-22 — Claude removed 5 album photos at Charles's request (photo-38.jpg photo-11.jpg family-11.jpg photo-33.jpg photo-13.jpg).
 - 2026-12-22 — Claude added 9 photos from Charles's second Google Photos album (photo2-NN.jpg), placed by date, and updated the album caption to his wording.
 - 2026-12-22 — Claude updated the album caption to Charles's new wording (lightly polished).
+- 2026-12-22 — Claude trimmed the album from 65 to 30 photos at Charles's request (one or two per stage of life). Removed photos are kept in Charles's Claude project files (author-website/album-removed/) so any can be restored.
