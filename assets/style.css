@@ -166,3 +166,4 @@ html[lang^="zh"] .eyebrow,html[lang^="zh"] .part .num{letter-spacing:.08em}
  .langbar .wrap{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none}
  .langbar a,.langbar span{white-space:nowrap}
 }
+.story .pic.pair{display:grid;grid-template-columns:1fr 1fr;gap:2px}
