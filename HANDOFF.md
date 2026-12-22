@@ -68,3 +68,4 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-22 — Replaced all 18 translated PDF/EPUB downloads with corrected editions (chapter 24 church name now Shady Grove Baptist Church; Thai PDF quotation marks fixed).
 - 2026-12-22 — Shady Grove Baptist Church photo back on the Ch 40 story card; Charles approved its use.
 - 2026-12-22 — Added Indonesian (/id/), Malay (/ms/) and Urdu (/ur/, right-to-left, Nastaliq/Naskh system fonts) pages with free PDF/EPUB downloads and covers; language bar and homepage languages section list all 12 editions.
+- 2026-12-22 — At Charles's request, removed 16 family album photos that show children, grandchildren or other relatives (copies kept privately in project files). The album now shows only Charles alone or Charles with Christi (14 photos). The wedding and harbor photos on the marriage story stay.
