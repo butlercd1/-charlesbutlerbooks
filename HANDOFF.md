@@ -73,3 +73,4 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-22 — At Charles's request, also removed the wedding and harbor photos (the marriage story shows the etching again) and seven album photos of his children when young; album now 16 photos. Copies kept privately in project files.
 - 2026-12-22 — Added Charles's Baghdad and Kandahar photos to the album (labeled with the place names; ID badge blurred; metadata stripped). Album entries may now be {file, caption}.
 - 2026-12-23 — Marriage story (Ch 26) now shows Charles's wedding photo (story-wedding.jpg, his Firefly-cleaned version); two Egypt photos (Sphinx, tomb) added to the album after the Eiffel Tower photo, at his request.
+- 2026-12-23 — Tomb photo captioned "With Dr. Zahi Hawass in King Tut's tomb" (Charles's words); album entries may set their own alt.
