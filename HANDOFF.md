@@ -76,3 +76,4 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-23 — Tomb photo captioned "With Dr. Zahi Hawass in King Tut's tomb" (Charles's words); album entries may set their own alt.
 - 2026-12-25 — Added Charles's 1989 photo of him and Christi to the album (caption "Charles and Christi, 1989"), at his request.
 - 2026-12-25 — Added the paid French edition (Le demi-pouce avant l’éternité) to Books and the shop with Charles's Amazon link (https://a.co/d/02zBB4p0; format not yet known). No free download (Charles charges for the new translations).
+- 2026-12-25 — Added the paid Spanish edition (La media pulgada antes de la eternidad) to Books and the shop; French and Spanish buttons now read "Hardcover on Amazon" (Charles: both links are the hardcover). Ebook/paperback links still to come.
