@@ -79,3 +79,4 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-25 — Added the paid Spanish edition (La media pulgada antes de la eternidad) to Books and the shop; French and Spanish buttons now read "Hardcover on Amazon" (Charles: both links are the hardcover). Ebook/paperback links still to come.
 - 2026-12-25 — French edition: added Ebook on Amazon button (https://a.co/d/057jpDoK).
 - 2026-12-25 — French edition: added Paperback on Amazon button (https://a.co/d/0cCuCNYK); all three French formats linked.
+- 2026-12-25 — Spanish edition: added Ebook (https://a.co/d/04D1t53Y) and Paperback (https://a.co/d/0ctqM2zR) buttons; all three Spanish formats linked.
