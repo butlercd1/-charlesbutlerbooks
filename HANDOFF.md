@@ -74,3 +74,4 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-22 — Added Charles's Baghdad and Kandahar photos to the album (labeled with the place names; ID badge blurred; metadata stripped). Album entries may now be {file, caption}.
 - 2026-12-23 — Marriage story (Ch 26) now shows Charles's wedding photo (story-wedding.jpg, his Firefly-cleaned version); two Egypt photos (Sphinx, tomb) added to the album after the Eiffel Tower photo, at his request.
 - 2026-12-23 — Tomb photo captioned "With Dr. Zahi Hawass in King Tut's tomb" (Charles's words); album entries may set their own alt.
+- 2026-12-25 — Added Charles's 1989 photo of him and Christi to the album (caption "Charles and Christi, 1989"), at his request.
