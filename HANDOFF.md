@@ -82,3 +82,4 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-25 — Spanish edition: added Ebook (https://a.co/d/04D1t53Y) and Paperback (https://a.co/d/0ctqM2zR) buttons; all three Spanish formats linked.
 - 2026-12-25 — Added Charles's 2002 undercover photo (Atlanta, 17 lbs of meth) to the album before Baghdad, with his caption.
 - 2026-12-25 — Added Charles's Camp Leatherneck photo (Christmas 2013) to the album after Kandahar; family photos, papers, phone and mailing label in the background blurred before committing.
+- 2026-12-25 — Captioned photo2-05 "Training the Royal Thai Police Border Patrol, January 2022" (Charles's explanation).
