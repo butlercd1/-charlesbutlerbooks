@@ -78,3 +78,4 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-25 — Added the paid French edition (Le demi-pouce avant l’éternité) to Books and the shop with Charles's Amazon link (https://a.co/d/02zBB4p0; format not yet known). No free download (Charles charges for the new translations).
 - 2026-12-25 — Added the paid Spanish edition (La media pulgada antes de la eternidad) to Books and the shop; French and Spanish buttons now read "Hardcover on Amazon" (Charles: both links are the hardcover). Ebook/paperback links still to come.
 - 2026-12-25 — French edition: added Ebook on Amazon button (https://a.co/d/057jpDoK).
+- 2026-12-25 — French edition: added Paperback on Amazon button (https://a.co/d/0cCuCNYK); all three French formats linked.
