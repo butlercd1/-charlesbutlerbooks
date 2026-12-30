@@ -103,6 +103,7 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-30 — PR #45 merged after Charles reported the stretched cover on `/mission/`; the live page now shows it at true proportions. Full site check at 1280 and 390 px: no broken or stretched images, all local links resolve, all 24 free downloads match the repository files. Not checked: the Amazon links (blocked in Claude's browser) and YouTube playback; Charles to tap those.
 - 2026-12-30 — PR #46 merged with Charles's approval: `/mission/` now describes support as a thank-you tip for the free books, and the Stripe checkout small print was changed to match. Keep this wording unless Charles changes it.
 - 2026-12-30 — PR #44 merged: `/phrasebooks/` shows $4.99 with PDF + EPUB. Claude then created all 14 Payhip listings at Charles's request (title, $4.99, description with the approved notice). They are INVISIBLE and have no book files or covers yet. Do not create duplicates.
+- 2026-12-30 — Claude (branch `claude/project-thread-w36mr7`, awaiting Charles's approval): new `/open/` page, "How to open your book" (iPhone, Android, computer), after Charles could not find a purchased book on an iPhone. One line on `/phrasebooks/` links to it; homepage unchanged. Keep Payhip's checkout redirect OFF: it replaces the instant download page.
 
 ## Online store — awaiting Charles's go-live approval
 
