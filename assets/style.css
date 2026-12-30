@@ -189,3 +189,15 @@ html[lang=ur] h1,html[lang=ur] h2,html[lang=ur] h3{line-height:1.8}
 .video .points li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;transform:rotate(45deg);background:var(--gold)}
 .video .note{color:var(--muted);font-size:14px;margin:8px 0 0}
 @media(max-width:800px){.videos{grid-template-columns:1fr}}
+
+.video .more summary{list-style:none;cursor:pointer;display:inline-block;margin:6px 0 4px;padding:9px 18px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);font-size:15px;letter-spacing:.04em}
+.video .more summary::-webkit-details-marker{display:none}
+.video .more summary::after{content:"";display:inline-block;width:7px;height:7px;margin-left:10px;border:solid var(--gold);border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg);transition:transform .2s}
+.video .more[open] summary::after{transform:translateY(1px) rotate(-135deg)}
+.video .more .o,.video .more[open] .c{display:none}
+.video .more[open] .o{display:inline}
+.video .more[open] summary{margin-top:10px}
+.video .more .points{margin-top:6px}
+.video .more[open]{display:flex;flex-direction:column-reverse;align-items:flex-start}
+.video ul.points[hidden]{display:none}
+.videos{align-items:start}
