@@ -88,3 +88,4 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-30 — Video 1 card: title, show name and 5 notes from the video's official description (Peter Williams, Winston Marshall Show).
 - 2026-12-30 — Peter Williams video notes rewritten from the full transcript Charles sent (7 bullets).
 - 2026-12-30 — Shroud video card: real title ("The Face of God", Dr. Jeremiah Johnston), from Charles's screenshot.
+- 2026-12-30 — Shroud video ("The Face of God") notes: 8 bullets written from the transcript Charles sent.
