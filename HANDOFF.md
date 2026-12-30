@@ -93,3 +93,4 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-30 — Video notes now show 4 bullets with a "Read all N notes" / "Show fewer" button (plain HTML details, no script). Peter Williams video expanded to 18 bullets from the transcript.
 - 2026-12-30 — New `/phrasebooks/` page (The No-Shrug Phrasebooks, 14 languages) at Charles's request, linked from the homepage and shop, not in the main catalog. Buttons say "Coming soon" until Charles supplies checkout links. These are paid books: do NOT commit the PDFs here, the repository is public.
 - 2026-12-30 — Homepage: short "Other books by Charles Butler" phrasebook ad under the book list, linking to /phrasebooks/, at Charles's request.
+- 2026-12-30 — Homepage decluttered at Charles's request: phrasebook ad cut to one line under the book list, Phrasebooks removed from the homepage top menu (still in the shop menu). Keep the homepage uncluttered.
