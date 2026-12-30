@@ -105,7 +105,7 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-30 — PR #44 merged: `/phrasebooks/` shows $4.99 with PDF + EPUB. Claude then created all 14 Payhip listings at Charles's request (title, $4.99, description with the approved notice). They are INVISIBLE and have no book files or covers yet. Do not create duplicates.
 - 2026-12-30 — Claude (branch `claude/project-thread-w36mr7`, awaiting Charles's approval): new `/open/` page, "How to open your book" (iPhone, Android, computer), after Charles could not find a purchased book on an iPhone. One line on `/phrasebooks/` links to it; homepage unchanged. Keep Payhip's checkout redirect OFF: it replaces the instant download page.
 
-## Online store — awaiting Charles's go-live approval
+## Online store — live
 
 - 2026-12-30 — ChatGPT verified the corrected upload archive (Spanish SIM card pronunciation is SEEM, not SEEN; 14 language folders, 42 files). Uploaded each existing listing's single PDF, EPUB and front cover and reopened all 14 listings to verify the files, title, $4.99 USD price, required AI-assisted translation/medical notice and Invisible status. Stripe is connected. No duplicate products, no bank/payout/tax changes, no charged card, no public website changes. The ZIP and paid files remain outside GitHub.
 
@@ -124,7 +124,7 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
    - turkish: https://payhip.com/b/3jFPI
    - urdu: https://payhip.com/b/xUtwg
    - vietnamese: https://payhip.com/b/UZEub
-2. **STOP until Charles explicitly approves go-live.** Then set all 14 existing listings to Visible. Open every product link signed out and verify the language, title and $4.99 price.
-3. After all 14 listings pass, mark draft PR #47 ready and merge its existing buy buttons (branch `claude/payhip-buttons`). No homepage or unrelated changes. Until then the live buttons stay "Coming soon".
-4. Test all 14 website Buy buttons at desktop and phone widths. Create a temporary 100%-off Payhip coupon, obtain one book, verify that both the PDF and EPUB download and open, then delete the coupon. Never charge a card.
-5. Update this handoff after the live checks. Free editions stay free. No paid files, passwords or keys in this public repository.
+2. **Completed 2026-12-30:** Charles explicitly approved the launch. ChatGPT set all 14 existing listings to Visible and verified the dashboard (14 active listings, no Hidden labels, $4.99 each). Opened each buyer-facing Payhip page and verified the correct language, price, purchase controls and exact AI/medical notice. No duplicate products.
+3. **Completed:** Charles explicitly approved merging PR #47. Merged at `1c9fa5113ad1245cc2e6a298ed2883f9b9834840`; GitHub Pages deployment succeeded. Opened the live `/phrasebooks/` page and actually clicked all 14 Buy for $4.99 buttons; each opened the correct Payhip product. No Coming soon labels; covers and notice remain. Desktop viewport 1363 px, no horizontal overflow. Homepage unchanged. A fresh phone-width visual check remains outstanding.
+4. **Partial delivery test:** a temporary single-use Spanish-only 100%-off coupon brought checkout to USD $0.00. The download action hit a human-verification challenge before fulfillment; the PDF and EPUB delivery/opening test could not be completed. Coupon removed and zero coupons verified. No card charged; no order confirmed. A fresh no-charge delivery test remains outstanding.
+5. Free editions stay free. No paid files, passwords or keys in this public repository. For future edits, reuse the existing 14 products and links; do not create duplicates.
