@@ -87,3 +87,4 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-30 — New "Supporting videos" section (#videos, "Learn more about the historical Jesus") with two YouTube videos Charles chose, plus a "Supporting videos" link in the top menu. Posters are our own images (no YouTube thumbnails or embeds, so nothing loads from Google). Commentary bullets will be added from the real transcripts once available.
 - 2026-12-30 — Video 1 card: title, show name and 5 notes from the video's official description (Peter Williams, Winston Marshall Show).
 - 2026-12-30 — Peter Williams video notes rewritten from the full transcript Charles sent (7 bullets).
+- 2026-12-30 — Shroud video card: real title ("The Face of God", Dr. Jeremiah Johnston), from Charles's screenshot.
