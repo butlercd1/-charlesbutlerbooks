@@ -100,6 +100,7 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-30 — Claude created the live Stripe Payment Link "Support My Global Mission — Charles Butler" (https://buy.stripe.com/7sYeVd9YzgPafJx8pY1Nu00; one-time, visitor chooses the amount, $10 suggested) and added its button to `mission/index.html` on PR #43. The checkout page opens in live mode with the right title and amount. No payment was made.
 - 2026-12-30 — Charles: "Keep the website clean and easy to use." In PR #43, Claude moved the mission link out of the homepage top menu to one line under the free editions. Do not add items to the homepage top menu unless Charles asks.
 - 2026-12-30 — PR #43 merged with Charles's approval; `/mission/` published with the live support link.
+- 2026-12-30 — PR #45 merged after Charles reported the stretched cover on `/mission/`; the live page now shows it at true proportions. Full site check at 1280 and 390 px: no broken or stretched images, all local links resolve, all 24 free downloads match the repository files. Not checked: the Amazon links (blocked in Claude's browser) and YouTube playback; Charles to tap those.
 
 ## Online store — still open
 
