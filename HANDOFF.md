@@ -102,10 +102,26 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-30 — PR #43 merged with Charles's approval; `/mission/` published with the live support link.
 - 2026-12-30 — PR #45 merged after Charles reported the stretched cover on `/mission/`; the live page now shows it at true proportions. Full site check at 1280 and 390 px: no broken or stretched images, all local links resolve, all 24 free downloads match the repository files. Not checked: the Amazon links (blocked in Claude's browser) and YouTube playback; Charles to tap those.
 - 2026-12-30 — PR #46 merged with Charles's approval: `/mission/` now describes support as a thank-you tip for the free books, and the Stripe checkout small print was changed to match. Keep this wording unless Charles changes it.
+- 2026-12-30 — PR #44 merged: `/phrasebooks/` shows $4.99 with PDF + EPUB. Claude then created all 14 Payhip listings at Charles's request (title, $4.99, description with the approved notice). They are INVISIBLE and have no book files or covers yet. Do not create duplicates.
 
 ## Online store — still open
 
-1. Payhip: create 14 products from `Payhip upload.zip` (PDF + EPUB + cover each), $4.99, titled `The No-Shrug Phrasebook: [Language] for Everyday People`, with the approved AI-translation and medical notice in each description. Nothing has been uploaded by Claude.
-2. Claude: swap the 14 "Coming soon" labels for the real Payhip product links (on `claude/phrasebook-store`).
-3. Test each Payhip button, checkout page and price. Test delivery with a 100%-off Payhip coupon so nobody is charged, then remove the coupon.
-4. Charles approves before the phrasebook store pull request (#44) is merged. Free editions stay free. No paid files, passwords or keys in this public repository.
+1. Upload each language's PDF, EPUB and front cover into its existing Payhip listing (Edit, then Contents tab for the files, Product tab for the cover). Claude's browser cannot upload files, so Charles or ChatGPT does this step.
+   - spanish: https://payhip.com/b/K6nTm
+   - french: https://payhip.com/b/tyF0Y
+   - arabic: https://payhip.com/b/NR5KH
+   - cantonese: https://payhip.com/b/XdDJe
+   - mandarin-chinese: https://payhip.com/b/J4sU3
+   - farsi: https://payhip.com/b/CmU7s
+   - hindi: https://payhip.com/b/NaAKI
+   - indonesian: https://payhip.com/b/L4glf
+   - japanese: https://payhip.com/b/1oFC4
+   - malay: https://payhip.com/b/zUpC6
+   - thai: https://payhip.com/b/mYRs8
+   - turkish: https://payhip.com/b/3jFPI
+   - urdu: https://payhip.com/b/xUtwg
+   - vietnamese: https://payhip.com/b/UZEub
+2. Claude checks each listing's files, then sets it to Visible.
+3. Merge the buy buttons (branch `claude/payhip-buttons`) only after the listings are visible. Until then the live buttons stay "Coming soon".
+4. Test checkout and delivery with a 100%-off Payhip coupon so nobody is charged, then remove the coupon.
+5. Free editions stay free. No paid files, passwords or keys in this public repository.
