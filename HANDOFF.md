@@ -2,7 +2,7 @@
 
 **Project:** Charles Butler Books — https://www.charlesbutlerbooks.com/  
 **Project owner:** Charles Butler  
-**Last updated:** 2026-12-21  
+**Last updated:** 2026-12-30  
 **Status:** Seven translated editions live (PR #3 merged). Language bar on every page proposed on branch `claude/language-bar`.
 
 ## Existing site
@@ -95,3 +95,17 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-30 — Homepage: short "Other books by Charles Butler" phrasebook ad under the book list, linking to /phrasebooks/, at Charles's request.
 - 2026-12-30 — Homepage decluttered at Charles's request: phrasebook ad cut to one line under the book list, Phrasebooks removed from the homepage top menu (still in the shop menu). Keep the homepage uncluttered.
 - 2026-12-30 — Phrasebooks page: added the 14 real covers, updated page counts and Spanish sample pages to the revised editions, and added a line saying the translations were AI-assisted and not yet checked by native speakers. Buttons stay "Coming soon" until the Payhip listings exist; then swap each for its Payhip link. Paid PDFs stay out of this repo.
+- 2026-12-30 — Claude, online store (branch `claude/phrasebook-store`, not merged). Charles approved $4.99 per phrasebook with PDF + EPUB in each purchase; each card on `/phrasebooks/` now says so. Buttons still read "Coming soon": no Payhip product links exist yet.
+- 2026-12-30 — Claude reviewed ChatGPT's PR #43 (`chatgpt/mission-support`): no horizontal overflow at 1280, 768, 390 and 320 px on the mission page and homepage; every local link, anchor and image on the site resolves. No overlap with `claude/phrasebook-store`. PR #43 was later merged (see below).
+- 2026-12-30 — Claude created the live Stripe Payment Link "Support My Global Mission — Charles Butler" (https://buy.stripe.com/7sYeVd9YzgPafJx8pY1Nu00; one-time, visitor chooses the amount, $10 suggested) and added its button to `mission/index.html` on PR #43. The checkout page opens in live mode with the right title and amount. No payment was made.
+- 2026-12-30 — Charles: "Keep the website clean and easy to use." In PR #43, Claude moved the mission link out of the homepage top menu to one line under the free editions. Do not add items to the homepage top menu unless Charles asks.
+- 2026-12-30 — PR #43 merged with Charles's approval; `/mission/` published with the live support link.
+- 2026-12-30 — PR #45 merged after Charles reported the stretched cover on `/mission/`; the live page now shows it at true proportions. Full site check at 1280 and 390 px: no broken or stretched images, all local links resolve, all 24 free downloads match the repository files. Not checked: the Amazon links (blocked in Claude's browser) and YouTube playback; Charles to tap those.
+- 2026-12-30 — PR #46 merged with Charles's approval: `/mission/` now describes support as a thank-you tip for the free books, and the Stripe checkout small print was changed to match. Keep this wording unless Charles changes it.
+
+## Online store — still open
+
+1. Payhip: create 14 products from `Payhip upload.zip` (PDF + EPUB + cover each), $4.99, titled `The No-Shrug Phrasebook: [Language] for Everyday People`, with the approved AI-translation and medical notice in each description. Nothing has been uploaded by Claude.
+2. Claude: swap the 14 "Coming soon" labels for the real Payhip product links (on `claude/phrasebook-store`).
+3. Test each Payhip button, checkout page and price. Test delivery with a 100%-off Payhip coupon so nobody is charged, then remove the coupon.
+4. Charles approves before the phrasebook store pull request (#44) is merged. Free editions stay free. No paid files, passwords or keys in this public repository.
