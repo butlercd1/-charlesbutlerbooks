@@ -91,3 +91,4 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-30 — Shroud video ("The Face of God") notes: 8 bullets written from the transcript Charles sent.
 - 2026-12-30 — Shroud video notes expanded to 19 bullets at Charles's request ("Use a lot of bullets").
 - 2026-12-30 — Video notes now show 4 bullets with a "Read all N notes" / "Show fewer" button (plain HTML details, no script). Peter Williams video expanded to 18 bullets from the transcript.
+- 2026-12-30 — New `/phrasebooks/` page (The No-Shrug Phrasebooks, 14 languages) at Charles's request, linked from the homepage and shop, not in the main catalog. Buttons say "Coming soon" until Charles supplies checkout links. These are paid books: do NOT commit the PDFs here, the repository is public.
