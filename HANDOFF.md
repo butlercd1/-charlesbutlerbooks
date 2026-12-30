@@ -98,6 +98,7 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-30 — Claude, online store (branch `claude/phrasebook-store`, not merged). Charles approved $4.99 per phrasebook with PDF + EPUB in each purchase; each card on `/phrasebooks/` now says so. Buttons still read "Coming soon": no Payhip product links exist yet.
 - 2026-12-30 — Claude reviewed ChatGPT's PR #43 (`chatgpt/mission-support`): no horizontal overflow at 1280, 768, 390 and 320 px on the mission page and homepage; every local link, anchor and image on the site resolves. No overlap with `claude/phrasebook-store`. PR #43 stays a draft until Charles approves.
 - 2026-12-30 — Claude created the live Stripe Payment Link "Support My Global Mission — Charles Butler" (https://buy.stripe.com/7sYeVd9YzgPafJx8pY1Nu00; one-time, visitor chooses the amount, $10 suggested) and added its button to `mission/index.html` on PR #43. The checkout page opens in live mode with the right title and amount. No payment was made.
+- 2026-12-30 — Charles: "Keep the website clean and easy to use." In PR #43, Claude moved the mission link out of the homepage top menu to one line under the free editions. Do not add items to the homepage top menu unless Charles asks.
 
 ## Online store — still open
 
