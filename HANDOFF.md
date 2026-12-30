@@ -84,3 +84,4 @@ Expected filenames: `Half Inch Before Eternity - <Language>.pdf`, `Half Inch Bef
 - 2026-12-25 — Added Charles's Camp Leatherneck photo (Christmas 2013) to the album after Kandahar; family photos, papers, phone and mailing label in the background blurred before committing.
 - 2026-12-25 — Captioned photo2-05 "Training the Royal Thai Police Border Patrol, January 2022" (Charles's explanation).
 - 2026-12-25 — Thai police caption now says "near the Myanmar border".
+- 2026-12-30 — New "Supporting videos" section (#videos, "Learn more about the historical Jesus") with two YouTube videos Charles chose, plus a "Supporting videos" link in the top menu. Posters are our own images (no YouTube thumbnails or embeds, so nothing loads from Google). Commentary bullets will be added from the real transcripts once available.
